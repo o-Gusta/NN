@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Noticiário Nacional - NN</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1>NN</h1>
+                    <span>Noticiário Nacional</span>
+                </div>
+                
+                <nav class="nav">
+                    <ul>
+                        <li><a href="#" data-category="all" class="nav-link active">Todas</a></li>
+                        <li><a href="#" data-category="politica" class="nav-link">Política</a></li>
+                        <li><a href="#" data-category="economia" class="nav-link">Economia</a></li>
+                        <li><a href="#" data-category="mundo" class="nav-link">Mundo</a></li>
+                        <li><a href="#" data-category="tecnologia" class="nav-link">Tecnologia</a></li>
+                        <li><a href="#" data-category="saude" class="nav-link">Saúde</a></li>
+                    </ul>
+                </nav>
+                
+                <div class="search-container">
+                    <input type="text" id="searchInput" placeholder="Buscar notícias..." class="search-input">
+                    <button id="searchBtn" class="search-btn">
+                        <i class="fas fa-search"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        <div class="container">
+            <!-- Loading Indicator -->
+            <div id="loading" class="loading">
+                <div class="spinner"></div>
+                <p>Carregando notícias...</p>
+            </div>
+
+            <!-- Stats Section -->
+            <section class="stats-section">
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <i class="fas fa-newspaper"></i>
+                        <div class="stat-info">
+                            <span class="stat-number" id="totalNoticias">0</span>
+                            <span class="stat-label">Total de Notícias</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <i class="fas fa-clock"></i>
+                        <div class="stat-info">
+                            <span class="stat-number" id="ultimaAtualizacao">--</span>
+                            <span class="stat-label">Última Atualização</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <i class="fas fa-sync-alt"></i>
+                        <div class="stat-info">
+                            <button id="updateBtn" class="update-btn">
+                                <i class="fas fa-sync-alt"></i>
+                                Atualizar
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- News Grid -->
+            <section class="news-section">
+                <div class="section-header">
+                    <h2 id="sectionTitle">Últimas Notícias</h2>
+                    <div class="filter-controls">
+                        <select id="sortSelect" class="sort-select">
+                            <option value="newest">Mais Recentes</option>
+                            <option value="oldest">Mais Antigas</option>
+                        </select>
+                    </div>
+                </div>
+                
+                <div id="newsGrid" class="news-grid">
+                    <!-- News cards will be inserted here by JavaScript -->
+                </div>
+                
+                <!-- Pagination -->
+                <div id="pagination" class="pagination">
+                    <!-- Pagination buttons will be inserted here by JavaScript -->
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- News Modal -->
+    <div id="newsModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div id="modalContent">
+                <!-- Modal content will be inserted here by JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h3>NN</h3>
+                    <p>Noticiário Nacional</p>
+                </div>
+                <div class="footer-info">
+                    <p>&copy; 2024 Noticiário Nacional. Todos os direitos reservados.</p>
+                    <p>Desenvolvido com tecnologia de scraping automático do G1.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

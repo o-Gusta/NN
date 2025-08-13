@@ -1,0 +1,10 @@
+Tabela: noticias
+- id (INT, PRIMARY KEY, AUTO_INCREMENT)
+- fonte (VARCHAR(255))
+- titulo (VARCHAR(255))
+- texto (TEXT)
+- palavras_chave (TEXT)
+- data_publicacao (DATETIME)
+- url (VARCHAR(255))
+
+
